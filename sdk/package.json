@@ -1,0 +1,42 @@
+{
+  "name": "@zkforge/sdk",
+  "version": "1.0.0",
+  "description": "Official TypeScript SDK for ZKForge services including x402 payments",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write \"**/*.ts\""
+  },
+  "keywords": [
+    "zkforge",
+    "x402",
+    "payments",
+    "blockchain",
+    "crypto",
+    "solana",
+    "ethereum",
+    "api",
+    "sdk"
+  ],
+  "author": "ZKForge Team <dev@zkforge.io>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zkforge/sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zkforge/sdk/issues"
+  },
+  "homepage": "https://zkforge.io",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
